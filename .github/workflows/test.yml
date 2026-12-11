@@ -72,7 +72,7 @@ jobs:
           if os.environ['BUILT_IN_KOTLIN'] == 'false':
               settings = root / 'example/android/settings.gradle'
               content = settings.read_text().replace('version "9.0.1"', 'version "8.8.2"')
-              content = content.replace('version "2.2.20"', 'version "2.1.0"')
+              content = content.replace('version "2.2.20"', 'version "2.1.20"')
               settings.write_text(content)
               app = root / 'example/android/app/build.gradle'
               app.write_text(app.read_text().replace('    id "com.android.application"', '    id "com.android.application"\n    id "kotlin-android"'))
