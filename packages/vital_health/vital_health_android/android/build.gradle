@@ -2,7 +2,7 @@ group 'io.vital.health'
 version '1.0-SNAPSHOT'
 
 buildscript {
-    ext.vital_sdk_version = '4.2.2'
+    ext.vital_sdk_version = '5.1.0'
 
     repositories {
         google()
@@ -26,7 +26,7 @@ apply plugin: 'com.android.library'
 android {
     namespace "io.vital.health"
 
-    compileSdk 34
+    compileSdk 36
 
     defaultConfig {
         minSdkVersion 26
