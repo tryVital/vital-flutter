@@ -1,0 +1,23 @@
+{
+  "pins" : [
+    {
+      "identity" : "combinecorebluetooth",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/StarryInternet/CombineCoreBluetooth.git",
+      "state" : {
+        "revision" : "72b672e3adfdb0af357bfcebd4ef185429076405",
+        "version" : "0.8.0"
+      }
+    },
+    {
+      "identity" : "vital-ios",
+      "kind" : "remoteSourceControl",
+      "location" : "https://github.com/tryVital/vital-ios.git",
+      "state" : {
+        "revision" : "a99f91d1573d900eecf399963936df6517aee9ae",
+        "version" : "1.10.0"
+      }
+    }
+  ],
+  "version" : 2
+}

@@ -336,7 +336,11 @@ public class SwiftVitalHealthKitPlugin: NSObject, FlutterPlugin {
           return
         }
 
-        self?.channel.invokeMethod("sendStatus", arguments: mapStatusToArguments(value))
+        guard let arguments = mapStatusToArguments(value) else {
+          return
+        }
+
+        self?.channel.invokeMethod("sendStatus", arguments: arguments)
       }
     }
 
@@ -438,8 +442,12 @@ enum VitalError: Error {
   case UnsupportedProvider(String)
 }
 
-private func mapStatusToArguments(_ status: VitalHealthKitClient.Status) -> [Any?]{
+private func mapStatusToArguments(_ status: VitalHealthKitClient.Status) -> [Any?]? {
   switch status {
+    // Workout stream is an SDK-internal resource with no Flutter counterpart.
+    case .failedSyncing(.workoutStream, _), .successSyncing(.workoutStream, _),
+         .nothingToSync(.workoutStream), .syncing(.workoutStream):
+      return nil
     case .failedSyncing(let resource, let error):
       return ["failedSyncing", mapVitalResourceToResource(resource), error?.localizedDescription]
     case .successSyncing(let resource, let data):
@@ -461,6 +469,8 @@ private func mapVitalResourceToResource(_ resource: VitalResource) -> String {
     return "body"
   case .workout:
     return "workout"
+  case .workoutStream:
+    return "workoutStream"
   case .activity:
     return "activity"
   case .sleep:
