@@ -16,9 +16,10 @@ jobs:
         with:
           distribution: 'zulu'
           java-version: '17'
-      - uses: flutter-actions/setup-flutter@v4
-        with:
-          channel: stable
+      - name: Install Flutter
+        run: |
+          git clone https://github.com/flutter/flutter.git --branch stable --depth 1 "$RUNNER_TEMP/flutter"
+          echo "$RUNNER_TEMP/flutter/bin" >> "$GITHUB_PATH"
       - run: flutter --version
       - run: flutter pub get packages/vital_core/vital_core
       - run: flutter pub get packages/vital_core/vital_core_ios
@@ -49,10 +50,10 @@ jobs:
         with:
           distribution: 'zulu'
           java-version: '17'
-      - uses: flutter-actions/setup-flutter@v4
-        with:
-          channel: stable
-          version: ${{ matrix.flutter }}
+      - name: Install Flutter
+        run: |
+          git clone https://github.com/flutter/flutter.git --branch ${{ matrix.flutter }} --depth 1 "$RUNNER_TEMP/flutter"
+          echo "$RUNNER_TEMP/flutter/bin" >> "$GITHUB_PATH"
       - name: Use local packages and configure Android toolchain
         env:
           BUILT_IN_KOTLIN: ${{ matrix.built-in-kotlin }}
