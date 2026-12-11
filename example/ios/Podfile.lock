@@ -1,77 +1,22 @@
 PODS:
-  - CombineCoreBluetooth (0.3.1)
   - Flutter (1.0.0)
-  - integration_test (0.0.1):
-    - Flutter
   - permission_handler_apple (9.3.0):
     - Flutter
-  - url_launcher_ios (0.0.1):
-    - Flutter
-  - vital_core_ios (0.0.10):
-    - Flutter
-    - VitalCore (~> 1.8.8)
-  - vital_devices_ios (0.0.10):
-    - Flutter
-    - VitalDevices (~> 1.8.8)
-  - vital_health_ios (0.0.10):
-    - Flutter
-    - VitalHealthKit (~> 1.8.8)
-  - VitalCore (1.8.8):
-    - VitalLogging (~> 1.8.8)
-  - VitalDevices (1.8.8):
-    - CombineCoreBluetooth (~> 0.3.1)
-    - VitalCore (~> 1.8.8)
-  - VitalHealthKit (1.8.8):
-    - VitalCore (~> 1.8.8)
-  - VitalLogging (1.8.8)
 
 DEPENDENCIES:
   - Flutter (from `Flutter`)
-  - integration_test (from `.symlinks/plugins/integration_test/ios`)
   - permission_handler_apple (from `.symlinks/plugins/permission_handler_apple/ios`)
-  - url_launcher_ios (from `.symlinks/plugins/url_launcher_ios/ios`)
-  - vital_core_ios (from `.symlinks/plugins/vital_core_ios/ios`)
-  - vital_devices_ios (from `.symlinks/plugins/vital_devices_ios/ios`)
-  - vital_health_ios (from `.symlinks/plugins/vital_health_ios/ios`)
-
-SPEC REPOS:
-  trunk:
-    - CombineCoreBluetooth
-    - VitalCore
-    - VitalDevices
-    - VitalHealthKit
-    - VitalLogging
 
 EXTERNAL SOURCES:
   Flutter:
     :path: Flutter
-  integration_test:
-    :path: ".symlinks/plugins/integration_test/ios"
   permission_handler_apple:
     :path: ".symlinks/plugins/permission_handler_apple/ios"
-  url_launcher_ios:
-    :path: ".symlinks/plugins/url_launcher_ios/ios"
-  vital_core_ios:
-    :path: ".symlinks/plugins/vital_core_ios/ios"
-  vital_devices_ios:
-    :path: ".symlinks/plugins/vital_devices_ios/ios"
-  vital_health_ios:
-    :path: ".symlinks/plugins/vital_health_ios/ios"
 
 SPEC CHECKSUMS:
-  CombineCoreBluetooth: 87fc830440fa8b1e1024c35eaa5e116e743c2660
-  Flutter: e0871f40cf51350855a761d2e70bf5af5b9b5de7
-  integration_test: d5929033778cc4991a187e4e1a85396fa4f59b3a
+  Flutter: 71a624a5bc0c04062bf19101d501e466baf2fb47
   permission_handler_apple: 4ed2196e43d0651e8ff7ca3483a069d469701f2d
-  url_launcher_ios: 694010445543906933d732453a59da0a173ae33d
-  vital_core_ios: f7de9725133c98dda55e674472f4470869265f4d
-  vital_devices_ios: a3e460304f2594291f4f60121e167150310a3dec
-  vital_health_ios: 0977d67726a89c58d0d85bce047029c440e0ccec
-  VitalCore: 066220b97827e691793cf0d19811e3d811751d48
-  VitalDevices: c215ec3f1eb4ffba54eae384eabb6ea7c5981dfd
-  VitalHealthKit: 0103472dbc54f48c50b8ed9cb6ec4164278fcc93
-  VitalLogging: 66a7660037f8c1be506b0c838a6784ac89192970
 
-PODFILE CHECKSUM: f21161b81928bd85faa21a8d8a8be5daa58b7b47
+PODFILE CHECKSUM: ec944270f3a92827d81075884f4f49254dcdf4ea
 
 COCOAPODS: 1.16.2
