@@ -1,3 +1,7 @@
+## 5.0.0
+
+ - Bump "vital_devices_platform_interface" to `5.0.0`.
+
 ## 4.6.2
 
  - Bump "vital_devices_platform_interface" to `4.6.2`.

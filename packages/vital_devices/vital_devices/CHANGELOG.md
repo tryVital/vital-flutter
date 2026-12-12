@@ -1,3 +1,12 @@
+## 5.0.0
+
+ - Bump "vital_devices" to `5.0.0`.
+ - **Breaking:** Requires Flutter 3.44 / Dart 3.12 or newer.
+ - **Breaking:** iOS: Distributed through Swift Package Manager only. CocoaPods is no longer supported; Swift Package Manager must not be disabled in your Flutter project. Remove any `VitalCore`, `VitalHealthKit` or `VitalDevices` pods from your `Podfile`.
+ - **Breaking:** Android: Requires `compileSdk` 36, Android Gradle Plugin 8.9.1 and Gradle 8.11.1 or newer. Apps applying the Kotlin Gradle Plugin need Kotlin 2.1.20 or newer.
+ - Android: Supports AGP 9 built-in Kotlin (`android.builtInKotlin=true`), on Flutter 3.47 or newer.
+ - Bump Junction iOS SDK to 1.10.0 and Junction Android SDK to 5.1.0.
+
 ## 4.6.2
 
  - Bump "vital_devices" to `4.6.2`.
